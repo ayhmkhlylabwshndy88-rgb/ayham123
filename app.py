@@ -22,10 +22,9 @@ print ( 10 + 5 + 12 + e + b + a%100)
  
 print("ayham")
 
-for i in range(10):
-    print(i)
+print("ayham")
 
-print("123")
+
 
 # 
 
